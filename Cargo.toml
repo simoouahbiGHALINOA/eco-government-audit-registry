@@ -1,0 +1,12 @@
+[package]
+name = "eco-government-audit-registry"
+version = "1.0.0"
+edition = "2024"
+
+[lib]
+name = "eco_government_audit_registry"
+path = "src/lib.rs"
+
+[[bin]]
+name = "eco-government-audit-registry"
+path = "src/main.rs"
