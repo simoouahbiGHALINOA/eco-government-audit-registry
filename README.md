@@ -95,3 +95,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-government-audit-registry) | [README](https://github.com/simoouahbiGHALINOA/eco-government-audit-registry#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-government-audit-registry/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Government Audit Registry
+
+**About 🧭:** Append-only government service audit records linked and 📋 verified with SHA-256 hash chains. | ECO-SYS
+
+🔏 **Website:** [https://simoouahbighalinoa.github.io/eco-government-audit-registry/](https://simoouahbighalinoa.github.io/eco-government-audit-registry/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🫒
+
+🦩 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
